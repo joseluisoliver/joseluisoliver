@@ -4,13 +4,15 @@
 
 I started out building Android and iOS apps with Kotlin, Java, Swift and Flutter. Today I coordinate releases across mobile, web and backend teams. I also build tools to answer questions that come up when planning a release.
 
-## What I’m building
+## Featured project
 
-**Meridiano** · In development
+### [Meridiano](https://github.com/joseluisoliver/meridiano)
 
-If a task slips by a week, which milestones are at risk? How much of the budget has the team already spent? Meridiano brings dependencies, time entries and costs together in a project dashboard.
+Which task should the team finish first? In the sample release, one API change unblocks both mobile checks. A Python report traces those dependencies and compares the cost of logged hours with the project budget. The web app brings sprint planning, a Kanban board and a Gantt chart into one workspace.
 
-`Laravel` · `React` · `TypeScript` · `PostgreSQL` · `Redis` · `Docker Compose`
+`Laravel` · `React` · `TypeScript` · `PostgreSQL` · `Redis` · `Docker Compose` · `Python` · `Kubernetes`
+
+[Dashboard](https://github.com/joseluisoliver/meridiano/blob/main/docs/capturas/resumen-escritorio.png) · [Python report](https://github.com/joseluisoliver/meridiano/tree/main/tools) · [Kubernetes Job](https://github.com/joseluisoliver/meridiano/tree/main/tools/k8s) · [CI results](https://github.com/joseluisoliver/meridiano/actions)
 
 ## Selected code
 
